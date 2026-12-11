@@ -1,0 +1,6 @@
+code,name,status,started_on,ended_on,predecessor,summary
+VPILOT,Vanguard Pilot,archived,2026-10-21,2026-10-26,,First pilot test (T20261021-1703: 180 runs) with changelog and test log
+JARVIS,Jarvis,archived,2026-10-26,2026-11-29,VPILOT,Jarvis Test 1 & 2 (200 market-years) plus weekly paper-trading ledgers
+JARVIS2,Jarvis 2 - Aggressive Lab,archived,2026-11-13,2026-12-13,JARVIS,Walk-forward (train 2019-22 / test 2023-26) and aggressive batch with real costs; Dual-Trend paper log
+EDGE,Edge Desk,archived,2026-11-30,2026-12-06,JARVIS2,Edge Desk test on paper account: desk prompt, Universe 40, nightly backtests, daily logs, killed list and playbook
+NEWDESK,New Desk (combined rules),planned,,,EDGE,New desk combining proven old rules with adjusted parameters from research and past failures

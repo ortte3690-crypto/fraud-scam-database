@@ -1,0 +1,4 @@
+# The built database and the private inventory/content stay local until the
+# repository is private (this repository is public).
+vault.db
+private/

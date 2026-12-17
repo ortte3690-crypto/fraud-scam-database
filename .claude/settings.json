@@ -7,8 +7,5 @@
         "repo": "anthropics/skills"
       }
     }
-  },
-  "enabledPlugins": {
-    "claude-api@anthropic-agent-skills": true
   }
 }

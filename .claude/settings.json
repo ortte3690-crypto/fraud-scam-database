@@ -1,4 +1,12 @@
 {
   "model": "claude-sonnet-5-5",
+  "extraKnownMarketplaces": {
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      }
+    }
+  },
   "advisorModel": "claude-opus-5-5"
 }

@@ -7,5 +7,6 @@
         "repo": "anthropics/skills"
       }
     }
-  }
+  },
+  "advisorModel": "claude-opus-5-5"
 }
